@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1714222945958" clover="3.2.0">
+  <project timestamp="1714222945958" name="All files">
+    <metrics statements="21" coveredstatements="17" conditionals="2" coveredconditionals="2" methods="9" coveredmethods="5" elements="32" coveredelements="24" complexity="0" loc="21" ncloc="21" packages="3" files="3" classes="3"/>
+    <package name="src">
+      <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="0"/>
+      <file name="App.tsx" path="/home/ext-hyd-sys-0020/Desktop/My react projects/ExpenseTracker test cases/my-app/src/App.tsx">
+        <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="5" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.componets">
+      <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="HomePageStyle.ts" path="/home/ext-hyd-sys-0020/Desktop/My react projects/ExpenseTracker test cases/my-app/src/componets/HomePageStyle.ts">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="1" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.componets.__test__">
+      <metrics statements="19" coveredstatements="16" conditionals="2" coveredconditionals="2" methods="8" coveredmethods="5"/>
+      <file name="HomePage.tsx" path="/home/ext-hyd-sys-0020/Desktop/My react projects/ExpenseTracker test cases/my-app/src/componets/__test__/HomePage.tsx">
+        <metrics statements="19" coveredstatements="16" conditionals="2" coveredconditionals="2" methods="8" coveredmethods="5"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="6" count="5" type="stmt"/>
+        <line num="11" count="5" type="stmt"/>
+        <line num="16" count="5" type="stmt"/>
+        <line num="17" count="5" type="stmt"/>
+        <line num="18" count="5" type="stmt"/>
+        <line num="19" count="2" type="stmt"/>
+        <line num="20" count="2" type="stmt"/>
+        <line num="22" count="5" type="stmt"/>
+        <line num="23" count="1" type="cond" truecount="2" falsecount="0"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="26" count="5" type="stmt"/>
+        <line num="27" count="0" type="stmt"/>
+        <line num="28" count="0" type="stmt"/>
+        <line num="31" count="5" type="stmt"/>
+        <line num="33" count="16" type="stmt"/>
+        <line num="37" count="5" type="stmt"/>
+        <line num="115" count="16" type="stmt"/>
+        <line num="140" count="0" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
